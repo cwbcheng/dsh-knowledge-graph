@@ -378,4 +378,4 @@ Issue {
 
 ## License
 
-[MIT](LICENSE) © cwbcheng
+[MITNC-1.0](LICENSE) © cwbcheng

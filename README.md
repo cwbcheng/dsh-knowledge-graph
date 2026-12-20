@@ -852,4 +852,4 @@ ExternalClaim {
 
 ## 许可
 
-[MIT](LICENSE) © cwbcheng
+[MITNC-1.0](LICENSE) © cwbcheng
